@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hallo world</title>
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+    <div class="all">
+        <div class="head">
+            <h1>hallo welcome</h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+        </div>
+<!--  -->
+<div class="input">
+    <input type="text" placeholder=" title" id="title">
+    <div class="price">
+        <input onkeyup="gettottel()"  type="number" placeholder="price" id="price">
+        <input onkeyup="gettottel()"  type="number" placeholder="taxes" id="taxes">
+        <input onkeyup="gettottel()"  type="number" placeholder="ads" id="ads">
+        <input onkeyup="gettottel()"  type="number" placeholder="discount" id="discount">
+        <small  id="tottal"></small>
+    </div>
+    <input type="number" placeholder="count" id="count">
+    <input type="text" placeholder="category" id="category">
+    <button id="creat">create</button>
+</div>
+<div class="output">
+    <div class="search">
+        <input type="text" placeholder="seash" id="search">
+    </div>
+    <div class="btnsearch">
+        <button id="bytitle">by title</button>
+        <button id="bycategory">by category</button>
+    </div>
+    <table>
+        <tr>
+            <th>id</th>
+            <th>title</th>
+            <th>price</th>
+            <th>taxes</th>
+            <th>ads</th>
+            <th>discount</th>
+            <th>tottal</th>
+            <th>count</th>
+            <th>category</th>
+            <th>ubdata</th>
+            <th>delete</th>
+        </tr>
+        <tbody id="tbody">
+     
+        </tbody>
+    </table>
+</div>
+    </div>
+    <script src="./js/java.js"></script>
+</body>
+</html>
